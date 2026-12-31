@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+*.dll
+*.so
+*.exe
+*.log
+.env
+raw/
